@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Desa Bumiharjo" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [110.229, -7.603],
+            [110.239, -7.603],
+            [110.241, -7.598],
+            [110.235, -7.595],
+            [110.228, -7.596],
+            [110.226, -7.599],
+            [110.229, -7.603]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "puskesmas-1",
+    "nama": "Puskesmas Bumiharjo",
+    "kategori": "Kesehatan",
+    "alamat": "Jl. Raya Bumiharjo No. 12",
+    "koordinat": [-7.5995, 110.2345]
+  },
+  {
+    "id": "sd-1",
+    "nama": "SD Negeri Bumiharjo 1",
+    "kategori": "Pendidikan",
+    "alamat": "Dusun Krajan",
+    "koordinat": [-7.601, 110.2362]
+  },
+  {
+    "id": "balai-1",
+    "nama": "Balai Desa Bumiharjo",
+    "kategori": "Pelayanan",
+    "alamat": "Jl. Balai Desa No. 1",
+    "koordinat": [-7.6008, 110.2329]
+  },
+  {
+    "id": "pasar-1",
+    "nama": "Pasar Desa Bumiharjo",
+    "kategori": "Ekonomi",
+    "alamat": "Pasar Induk Bumiharjo",
+    "koordinat": [-7.5982, 110.2315]
+  }
+]

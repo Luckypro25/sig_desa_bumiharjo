@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desa Bumiharjo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <i class="bi bi-geo-alt-fill text-primary" style="font-size: 1.5rem;"></i>
+        <span class="fw-bold">Desa Bumiharjo</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#potensi">Potensi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#fasilitas">Fasilitas</a></li>
+        </ul>
+        <div class="d-flex gap-2 ms-lg-3">
+          <a class="btn btn-outline-primary" href="viewer/index.php">
+            <i class="bi bi-map"></i> Lihat Peta
+          </a>
+          <a class="btn btn-primary" href="admin/index.php">
+            <i class="bi bi-gear"></i> Admin
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <img src="assets/img/background.webp" alt="Panorama Desa Bumiharjo" class="hero__bg">
+    <div class="hero__content">
+      <i class="bi bi-geo-alt-fill" style="font-size: 4rem; color: #fff; margin-bottom: 16px;"></i>
+      <p class="eyebrow">Selamat datang</p>
+      <h1>Desa Bumiharjo</h1>
+      <p class="lead">Desa Bumiharjo, Maju, Mandiri, dan Berdaya Alam.</p>
+      <div class="hero__actions">
+        <a class="btn primary" href="viewer/index.php">
+          <i class="bi bi-map"></i> Lihat Peta Interaktif
+        </a>
+        <a class="btn ghost" href="admin/index.php">
+          <i class="bi bi-gear"></i> Panel Admin
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="profil" class="section section--light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow">Profil Resmi</p>
+          <h2>Desa Bumiharjo</h2>
+          <p class="lead">Kecamatan Keling - Kabupaten Jepara</p>
+          <div class="mt-4">
+            <span class="badge bg-primary fs-6 px-4 py-2">Maju, Mandiri, dan Berdaya Alam</span>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <div class="card">
+            <h3><i class="bi bi-info-circle text-primary"></i> Data Umum Desa</h3>
+            <table class="table table-borderless">
+              <tbody>
+                <tr><td><strong>Nama Desa</strong></td><td>Bumiharjo</td></tr>
+                <tr><td><strong>Kecamatan</strong></td><td>Keling</td></tr>
+                <tr><td><strong>Kabupaten</strong></td><td>Jepara</td></tr>
+                <tr><td><strong>Provinsi</strong></td><td>Jawa Tengah</td></tr>
+                <tr><td><strong>Kode Pos</strong></td><td>59454</td></tr>
+                <tr><td><strong>Jumlah Dusun</strong></td><td>4 Dusun</td></tr>
+                <tr><td><strong>Jumlah RW</strong></td><td>9 RW</td></tr>
+                <tr><td><strong>Jumlah RT</strong></td><td>42 RT</td></tr>
+                <tr><td><strong>Luas Wilayah</strong></td><td>± 30,98 km²</td></tr>
+                <tr><td><strong>Ketinggian</strong></td><td>0 – 15 mdpl (pesisir)</td></tr>
+                <tr><td><strong>Koordinat</strong></td><td>-6.4870, 110.9640</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card mb-4">
+          <h3><i class="bi bi-people text-primary"></i> Jumlah Penduduk (Data Disdukcapil 2024)</h3>
+          <div class="row text-center mt-3">
+            <div class="col-md-4">
+              <div class="p-3">
+                <i class="bi bi-gender-male text-primary" style="font-size: 2rem;"></i>
+                <h4 class="mt-2">4.528 jiwa</h4>
+                <p class="text-muted">Laki-laki</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-3">
+                <i class="bi bi-gender-female text-primary" style="font-size: 2rem;"></i>
+                <h4 class="mt-2">4.446 jiwa</h4>
+                <p class="text-muted">Perempuan</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-3">
+                <i class="bi bi-people-fill text-primary" style="font-size: 2rem;"></i>
+                <h4 class="mt-2">8.974 jiwa</h4>
+                <p class="text-muted">Total Penduduk</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="potensi" class="section">
+      <div class="container">
+        <div class="section__header">
+          <div>
+            <p class="eyebrow">Potensi Desa</p>
+            <h2>Kekayaan Alam & Ekonomi</h2>
+            <p>Berbagai potensi yang dimiliki Desa Bumiharjo untuk kemajuan bersama.</p>
+          </div>
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-flower1 text-primary" style="font-size: 1.5rem;"></i>
+              <h3>Pertanian & Peternakan</h3>
+            </div>
+            <ul class="list">
+              <li><i class="bi bi-check-circle text-success"></i> Jagung</li>
+              <li><i class="bi bi-check-circle text-success"></i> Singkong</li>
+              <li><i class="bi bi-check-circle text-success"></i> Kelapa</li>
+              <li><i class="bi bi-check-circle text-success"></i> Padi lahan tadah hujan</li>
+              <li><i class="bi bi-check-circle text-success"></i> Sapi & kambing (rumahan)</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-water text-primary" style="font-size: 1.5rem;"></i>
+              <h3>Perikanan Pesisir</h3>
+            </div>
+            <p>Karena berbatasan langsung dengan Laut Jawa (bagian utara), desa memiliki:</p>
+            <ul class="list">
+              <li><i class="bi bi-check-circle text-success"></i> Nelayan tangkap kecil</li>
+              <li><i class="bi bi-check-circle text-success"></i> Budidaya rumput laut skala kecil</li>
+              <li><i class="bi bi-check-circle text-success"></i> Tempat pendaratan ikan tradisional</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-shop text-primary" style="font-size: 1.5rem;"></i>
+              <h3>UMKM</h3>
+            </div>
+            <ul class="list">
+              <li><i class="bi bi-check-circle text-success"></i> Olahan ikan</li>
+              <li><i class="bi bi-check-circle text-success"></i> Kerajinan kayu & bambu</li>
+              <li><i class="bi bi-check-circle text-success"></i> Kuliner rumahan</li>
+              <li><i class="bi bi-check-circle text-success"></i> Batik pesisir (kecil)</li>
+            </ul>
+            <p class="mt-3 text-muted"><small>± 60 UMKM aktif (Data lokal desa)</small></p>
+          </div>
+
+          <div class="card">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-tree text-primary" style="font-size: 1.5rem;"></i>
+              <h3>Wisata Alam & Pesisir</h3>
+            </div>
+            <ul class="list">
+              <li><i class="bi bi-check-circle text-success"></i> Pantai Bringin</li>
+              <li><i class="bi bi-check-circle text-success"></i> Area mangrove & tambak</li>
+              <li><i class="bi bi-check-circle text-success"></i> Pesisir nelayan tradisional</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="batas" class="section section--light">
+      <div class="container">
+        <div class="section__header">
+          <div>
+            <p class="eyebrow">Batas Administratif</p>
+            <h2>Wilayah Desa Bumiharjo</h2>
+            <p>Berdasarkan data analisis wilayah.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-arrow-up-circle text-primary"></i>
+                <strong>Sebelah Utara:</strong>
+              </div>
+              <p class="ms-4">Laut Jawa</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-arrow-right-circle text-primary"></i>
+                <strong>Sebelah Timur:</strong>
+              </div>
+              <p class="ms-4">Desa Bandungharjo & Desa Banyumanis</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-arrow-down-circle text-primary"></i>
+                <strong>Sebelah Selatan:</strong>
+              </div>
+              <p class="ms-4">Desa Keling & Desa Dermolo</p>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <i class="bi bi-arrow-left-circle text-primary"></i>
+                <strong>Sebelah Barat:</strong>
+              </div>
+              <p class="ms-4">Desa Sidorejo & kawasan Perhutani KPH Keling</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fasilitas" class="section">
+      <div class="container">
+        <div class="section__header">
+          <div>
+            <p class="eyebrow">Infrastruktur & Fasilitas Desa</p>
+            <h2>Layanan Publik Terdekat</h2>
+            <p>Fasilitas yang tersedia di Desa Bumiharjo untuk melayani kebutuhan warga.</p>
+          </div>
+          <a class="btn ghost" href="viewer/index.php">Lihat di peta</a>
+        </div>
+
+        <div class="grid two mb-4">
+          <div class="card">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-mortarboard text-primary" style="font-size: 1.5rem;"></i>
+              <h3>Fasilitas Pendidikan</h3>
+            </div>
+            <ul class="list">
+              <li><i class="bi bi-check-circle text-success"></i> 1 SD Negeri</li>
+              <li><i class="bi bi-check-circle text-success"></i> 1 PAUD/TK</li>
+              <li><i class="bi bi-check-circle text-success"></i> Taman baca / PKBM</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-heart-pulse text-primary" style="font-size: 1.5rem;"></i>
+              <h3>Fasilitas Kesehatan</h3>
+            </div>
+            <ul class="list">
+              <li><i class="bi bi-check-circle text-success"></i> 1 Poskesdes</li>
+              <li><i class="bi bi-check-circle text-success"></i> Beberapa posyandu</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-building text-primary" style="font-size: 1.5rem;"></i>
+              <h3>Fasilitas Ibadah</h3>
+            </div>
+            <ul class="list">
+              <li><i class="bi bi-check-circle text-success"></i> Beberapa masjid</li>
+              <li><i class="bi bi-check-circle text-success"></i> Musholla di tiap dusun</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-geo-alt text-primary" style="font-size: 1.5rem;"></i>
+              <h3>Fasilitas Lainnya</h3>
+            </div>
+            <ul class="list">
+              <li><i class="bi bi-check-circle text-success"></i> Balai Desa Bumiharjo</li>
+              <li><i class="bi bi-check-circle text-success"></i> Lapangan sepak bola</li>
+              <li><i class="bi bi-check-circle text-success"></i> Pasar desa tradisional</li>
+              <li><i class="bi bi-check-circle text-success"></i> Pusat aktivitas nelayan</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section__header mt-5">
+          <div>
+            <p class="eyebrow">Peta Fasilitas</p>
+            <h3>Lokasi Fasilitas di Peta Interaktif</h3>
+            <p>Jelajahi semua fasilitas desa di peta interaktif kami.</p>
+          </div>
+        </div>
+        <div class="grid three" id="facility-cards">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <div>
+        <p class="eyebrow">Desa Bumiharjo</p>
+        <p>Jl. Raya Bumiharjo No. 1, Keling, Jepara, Indonesia</p>
+      </div>
+      <div class="footer__links">
+        <a href="#profil">Profil</a>
+        <a href="#potensi">Potensi</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="viewer/index.php">Peta</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
